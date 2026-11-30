@@ -29,7 +29,7 @@ registerStudentPack({
   dialogue: {
     training: { speaker: coach guide", lines: [
       "Hello, Welcome to basic training! Clear two waves of robots, then reach the gold exit.",
-      "Walk with WASD or the arrow keys. Face a robot and tap J or Space to strike.",
+      "Walk with WASD or the arrow keys. Face a robot and tap s or Space to strike.",
       "Each strike has a short cooldown. Holding the button does not keep attacking.",
       "Robots hurt you on contact. A white outline shows your brief damage protection.",
       "If your health reaches zero, press R to retry. Escape returns home at any time."
