@@ -29,6 +29,7 @@ registerStudentPack({
   dialogue: {
     training: { speaker: "Town guide", lines: [
       "Hello, Welcome to training! Clear two waves of robots, then reach the gold exit.",
+      "They have to the purple box",
       "Walk with WASD or the arrow keys. Face a robot and tap J or Space to strike.",
       "Each strike has a short cooldown. Holding the button does not keep attacking.",
       "Robots hurt you on contact. A white outline shows your brief damage protection.",
